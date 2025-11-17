@@ -1,0 +1,11 @@
+[package]
+name = "traitthings"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+arm = { git = "https://github.com/anoma/arm-risc0", tag = "v0.8.1", default-features = false, features = ["transaction",
+    "groth16_prover",
+] }
+async-trait = "0.1.89"
+serde = { version = "1.0", features = ["derive"] }
